@@ -1,0 +1,6 @@
+{
+  "name": "Andréia Teixeira - Nutrição Esportiva & Cardápios Fitness",
+  "description": "Plataforma web de gestão de cardápios fitness personalizados, cálculo de macronutrientes por modalidade esportiva, registro e gráfico de evolução de peso, impressão de cardápios e receitas, e orientações nutricionais especializadas por Andréia Teixeira.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
